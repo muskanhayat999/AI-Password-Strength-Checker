@@ -1,0 +1,16 @@
+FINAL MODEL EVALUATION
+
+Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1-score: 1.0000
+
+              precision    recall  f1-score   support
+
+        Weak       1.00      1.00      1.00       339
+      Medium       1.00      1.00      1.00       326
+      Strong       1.00      1.00      1.00       335
+
+    accuracy                           1.00      1000
+   macro avg       1.00      1.00      1.00      1000
+weighted avg       1.00      1.00      1.00      1000
